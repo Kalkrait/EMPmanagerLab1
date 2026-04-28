@@ -12,7 +12,6 @@ namespace EMPmanager
 {
     public partial class EMPform : Form
     {
-        private Employee Employee;
         private EmployeeManager employeeManager;
         private TextBox nameTextBox;
         private TextBox positionTextBox;
@@ -190,13 +189,7 @@ namespace EMPmanager
 
         }
 
-        [STAThread]
-        static void Main()
-        {
-            Application.EnableVisualStyles();
-            Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new EMPform());
-        }
+        
 
     }
 }
