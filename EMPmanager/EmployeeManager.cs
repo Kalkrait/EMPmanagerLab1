@@ -6,7 +6,7 @@ using System.Linq;
 
 namespace EMPmanager
 {
-    internal class EmployeeManager
+    public class EmployeeManager
     {
         public List<Employee> Employees { get; private set; }
         public EmployeeManager()

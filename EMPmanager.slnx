@@ -1,3 +1,8 @@
 <Solution>
+<<<<<<< Updated upstream
   <Project Path="EMPmanager/EMPmanager.csproj" />
+=======
+  <Project Path="EMPmanager/EMPmanager.csproj" Id="02351129-60b2-4829-bc3c-c14aa38f1cac" />
+  <Project Path="UnitTestProject1/UnitTestProject1.csproj" Id="5acd0f44-e79b-4935-9c55-bab42797f816" />
+>>>>>>> Stashed changes
 </Solution>
